@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dabby Designs Official Website</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            padding: 25px;
+            text-align: center;
+            font-size: 45px;
+            font-weight: bold;
+            background: linear-gradient(to right, red, yellow, green, blue);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* Search Bar */
+        .search-bar {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .search-bar input {
+            width: 60%;
+            padding: 14px;
+            font-size: 18px;
+            border: 2px solid red;
+            background: #0d0d0d;
+            color: white;
+            border-radius: 8px;
+        }
+
+        .search-bar input:focus {
+            outline: none;
+            box-shadow: 0 0 10px red;
+        }
+
+        /* Section Titles */
+        h1.section-title {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 35px;
+            font-weight: bold;
+            color: white;
+            text-shadow: 0 0 8px red;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 25px;
+            padding: 20px;
+        }
+
+        .item {
+            background: #111;
+            border: 2px solid red;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s ease;
+        }
+
+        .item:hover {
+            transform: scale(1.03);
+            box-shadow: 0 0 18px red;
+        }
+
+        .item img {
+            width: 100%;
+            height: 300px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .price {
+            font-size: 20px;
+            margin-top: 10px;
+            font-weight: bold;
+            color: red;
+        }
+
+        .stars {
+            color: gold;
+            margin: 5px 0;
+            font-size: 18px;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid red;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header> <em> DABBY DESIGNS OFFICIAL WEBSITE </em> </header>
+
+	BOOK NOW...........
+
+    <!-- SEARCH BAR -->
+    <div class="search-bar">
+        <input id="searchInput" type="text" placeholder="Search gowns, jackets, Ankara..." onkeyup="searchItems()" />
+    </div>
+
+    <!-- CLOTHING COLLECTION -->
+    <h1 class="section-title">Clothing Collection</h1>
+
+    <div class="container" id="productContainer">
+        
+        <div class="item" data-name="luxury gown">
+            <img src="https://image.pollinations.ai/prompt/elegant%20luxury%20evening%20gown%20fashion%20shoot" />
+            <h2>Luxury Gown</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦85,000</p>
+        </div>
+
+        <div class="item" data-name="designer jacket">
+            <img src="https://image.pollinations.ai/prompt/designer%20jacket%20fashion%20model%20studio" />
+            <h2>Designer Jacket</h2>
+            <div class="stars">★★★★☆</div>
+            <p class="price">₦120,000</p>
+        </div>
+
+        <div class="item" data-name="native wear">
+            <img src="https://image.pollinations.ai/prompt/african%20native%20agbada%20rich%20fabric%20fashion" />
+            <h2>Exclusive Native Wear</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦150,000</p>
+        </div>
+
+        <div class="item" data-name="evening dress">
+            <img src="https://image.pollinations.ai/prompt/elegant%20evening%20dress%20high%20fashion" />
+            <h2>Evening Dress</h2>
+            <div class="stars">★★★★☆</div>
+            <p class="price">₦95,000</p>
+        </div>
+    </div>
+
+    <!-- MATERIAL COLLECTION -->
+    <h1 class="section-title">Material Collection (Ankara, Asoebi, Jonkoso)</h1>
+
+    <div class="container">
+
+        <div class="item" data-name="ankara material">
+            <img src="https://image.pollinations.ai/prompt/vibrant%20ankara%20fabric%20pattern" />
+            <h2>Ankara Material</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦12,000 per yard</p>
+        </div>
+
+        <div class="item" data-name="asoebi material">
+            <img src="https://image.pollinations.ai/prompt/luxury%20asoebi%20lace%20fabric" />
+            <h2>Asoebi Lace</h2>
+            <div class="stars">★★★★☆</div>
+            <p class="price">₦25,000 per yard</p>
+        </div>
+
+        <div class="item" data-name="jonkoso material">
+            <img src="https://image.pollinations.ai/prompt/jonkoso%20traditional%20fabric" />
+            <h2>Jonkoso Fabric</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦18,000 per yard</p>
+        </div>
+
+        <div class="item" data-name="luxury asoebi">
+            <img src="https://image.pollinations.ai/prompt/gold%20embroidered%20asoebi%20fabric" />
+            <h2>Luxury Asoebi</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦40,000 per yard</p>
+        </div>
+    </div>
+
+    <!-- RECOMMENDATIONS -->
+    <h1 class="section-title">Recommended For You</h1>
+
+    <div class="container">
+
+        <div class="item">
+            <img src="https://image.pollinations.ai/prompt/elegant%20bridal%20wedding%20dress" />
+            <h2>Bridal Gown</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦200,000</p>
+        </div>
+
+        <div class="item">
+            <img src="https://image.pollinations.ai/prompt/classic%20men%27s%20agbada%20fashion" />
+            <h2>Classic Men's Agbada</h2>
+            <div class="stars">★★★★☆</div>
+            <p class="price">₦180,000</p>
+        </div>
+
+        <div class="item">
+            <img src="https://image.pollinations.ai/prompt/beautiful%20embroidered%20lace%20fabric" />
+            <h2>Embroidered Lace</h2>
+            <div class="stars">★★★★★</div>
+            <p class="price">₦30,000 per yard</p>
+        </div>
+
+    </div>
+
+    <script>
+        function searchItems() {
+            let input = document.getElementById("searchInput").value.toLowerCase();
+            let items = document.querySelectorAll(".item");
+
+            items.forEach(item => {
+                let name = item.getAttribute("data-name");
+                if (!name || name.includes(input)) {
+                    item.style.display = "block";
+                } else {
+                    item.style.display = "none";
+                }
+            });
+        }
+    </script>
+
+    <footer>
+        &copy; 2025 Dabby Designs — Quality Fashion & Premium Materials
+  
+</body>
